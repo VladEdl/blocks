@@ -1,0 +1,31 @@
+.container{
+    font-size: 0px;
+}
+.first>div{
+    width: 400px;
+    height: 400px;
+    display: inline-block;
+    background-color: red;
+    color: #fff;
+    outline: 2px solid blueviolet ;
+    font-size: 22px;
+}
+
+.second>div{
+    display: inline-block;
+    font-size: 22px;
+    background-color: greenyellow;
+    vertical-align: top;
+}
+
+.second-left>div{
+    width: 800px;
+    height: 200px;
+    outline: 2px solid aqua;
+}
+
+.second-right>div{
+    width: 400px;
+    height: 133.333px;
+    outline: 2px solid darkcyan;
+}
