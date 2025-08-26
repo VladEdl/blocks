@@ -1,5 +1,6 @@
 .container{
     font-size: 0px;
+    width: 1200px;
 }
 .first>div{
     width: 400px;
@@ -7,7 +8,7 @@
     display: inline-block;
     background-color: red;
     color: #fff;
-    outline: 2px solid blueviolet ;
+    outline: 2px solid darkblue;
     font-size: 22px;
 }
 
@@ -21,11 +22,52 @@
 .second-left>div{
     width: 800px;
     height: 200px;
-    outline: 2px solid aqua;
+    outline: 2px solid darkblue;
 }
 
 .second-right>div{
     width: 400px;
     height: 133.333px;
-    outline: 2px solid darkcyan;
+    outline: 2px solid darkblue;
+}
+
+.third>div{
+    display: inline-block;
+    background-color:darkcyan;
+    vertical-align: top;
+    font-size: 22px;
+}
+
+.third-left{
+    width: 400px;
+    height: 400px;
+    outline: 2px solid darkblue;
+}
+
+.top{
+    width: 800px;
+    height: 200px;
+    outline: 2px solid darkblue;
+}
+.bottom{
+    font-size: 0px;
+}
+.bottom>div{
+    display: inline-block;
+    vertical-align: top;
+    font-size: 20px;
+}
+
+.bottom-left{
+    width: 400px;
+    height: 200px;
+    outline: 2px solid darkblue;
+
+}
+
+.bottom-right{
+    width: 400px;
+    height: 100px;
+    outline: 2px solid darkblue;
+
 }
