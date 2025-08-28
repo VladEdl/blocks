@@ -84,7 +84,84 @@
     outline: 2px solid black;
 }
 
-.second-card{
+.second-card>div{
     font-size: 22px;
     background: #07f035;
+    /* vertical-align: top; */
 }
+
+.second-left-card {
+    
+    float: left;
+    /* vertical-align: top; */
+}
+
+.second-left-card>div{
+    width: 800px;
+    height: 200px;
+    outline: 2px solid black;
+}
+
+.second-right-card {
+    float: right;
+}
+
+.second-right-card>div{
+    width: 400px;
+    height: 133.333px;
+    overflow: hidden;
+    outline: 2px solid black;
+}
+
+.third-card>div{
+    font-size: 22px;
+    background: #fa04dd;
+}
+.third-left-card>div{
+    outline: 2px solid black;
+    width: 400px;
+    height: 400px;
+    float: left;
+    background: #fa04dd;
+    
+}
+
+.third-left-card{
+    content: "";
+    clear: both;
+
+}
+.third-right-card{
+    float: right;
+
+}
+
+.top-card{
+    float: right;
+    width: 800px;
+    height: 200px;
+    outline: 2px solid black;
+
+}
+
+.bottom-left-card{
+    float: left;
+    width: 400px;
+    height: 200px;
+    outline: 2px solid black;
+
+}
+
+/* .bottom-right-card-second{
+    float: right;
+} */
+
+.bottom-right-card>div{
+    width: 400px;
+    height: 100px;
+    float: right;
+    overflow: hidden;
+    outline: 2px solid black;
+
+}
+
